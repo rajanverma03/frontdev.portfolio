@@ -1,61 +1,44 @@
 # RAJAN VERMA
-**FRONTEND DEVELOPER | ENTRY-LEVEL**  
-Hyderabad, India • +91 8271494548 • rajanverma828452@gmail.com  
-GitHub: [github.com/rajanverma03](https://github.com/rajanverma03)
+**UI/UX-CENTRIC FRONTEND DEVELOPER**
+Hyderabad, India • rajanverma828452@gmail.com • [github.com/rajanverma03](https://github.com/rajanverma03) • [rajanverma.vercel.app](https://rajanverma.vercel.app/)
 
----
+PDF: [Rajan_Verma_Frontend_Web_Developer_Resume.pdf](Rajan_Verma_Frontend_Web_Developer_Resume.pdf)
 
-## PROFESSIONAL SUMMARY
+## About
+UI/UX-centric frontend developer who takes a product from first sketch to a working, responsive website, and builds the brand around it. I design in Figma, build with HTML, CSS, JavaScript, Bootstrap and Tailwind CSS, and handle the logo, motion graphic posts and social media that go with the launch. Three years as a game project manager taught me to start from the problem a screen has to solve.
 
-BCA graduate pursuing a career in Frontend Development, with foundational hands-on knowledge of HTML5, CSS3, and JavaScript. Experienced in developing and customising interactive web interfaces, working with DOM manipulation, event handling, and basic form validation. Brings 3+ years of creative design and project coordination experience, with a strong understanding of visual hierarchy, typography, and user experience. Interested in building responsive, accessible, and user-friendly web applications.
+## Projects
+### Business Labs - Agency Website (prototype)
+[github.com/rajanverma03/BusinessLabs](https://github.com/rajanverma03/BusinessLabs)
+- Designed and built a clickable website prototype for Business Labs, a digital and technology agency in Hyderabad: 14 pages including home, five service pages, case study, contact and project enquiry.
+- Turned the agency's logo into a 3D keyboard key that guides the scroll story, built with plain JavaScript, CSS and Three.js.
+- Made every page responsive for desktop, tablet and mobile, with a still-image fallback for slow devices and reduced-motion users.
+- Set up the brand foundations, design system, Figma files and developer handoff notes alongside the code.
 
----
+### Personal Portfolio Website (live)
+[rajanverma.vercel.app](https://rajanverma.vercel.app/)
+- Designed and built my portfolio in HTML, CSS and JavaScript, deployed on Vercel.
 
-## TECHNICAL SKILLS
+### JavaScript Projects
+[github.com/rajanverma03](https://github.com/rajanverma03)
+- Form validation with required fields, email checks and inline error messages; calculator, tic-tac-toe and stopwatch, all in vanilla JavaScript.
 
-- **Frontend Technologies:** HTML5, CSS3, JavaScript (ES6+ fundamentals)
-- **JavaScript Fundamentals:** Variables, Data Types, Functions, Arrow Functions, Arrays, Objects, Conditional Statements, DOM Manipulation, Event Listeners, Form Validation
-- **Development Tools:** Visual Studio Code, Git, GitHub (basic)
-- **Additional Exposure:** AI-assisted development tools
+## Experience
+### Vayu Studio - Game Project Manager (2023 - 2026)
+- Coordinated development on indie games including Future Fury and BGOC.
+- Redesigned a game HUD that players found cluttered and confusing: studied how they used it, then reworked the visual hierarchy.
+- Reviewed game interfaces with designers and developers and reported UI and gameplay issues during QA.
+- Kept tasks and team communication organised in Notion and Discord.
 
----
+### Freelance - Visual Designer (3+ years)
+- Created branding and digital graphics for Indian and international clients, from logo and visual identity to social media posts.
+- Handled design, motion graphic content and social media for brands end to end.
 
-## PROJECTS
+## Skills
+Responsive Web Design, HTML & CSS, JavaScript, Bootstrap, Tailwind CSS, PHP & MySQL (basic), Branding & Logo Design, Motion Graphics, Social Media Handling
 
-### **Personal Developer Portfolio Website** — *HTML5 | CSS3 | JavaScript | MySQL | PHP*
-- Developing and customising an interactive personal portfolio using HTML, CSS, and JavaScript.
-- Working on responsive layouts and interactive interface elements.
-- Reviewing and modifying existing code to customise layouts, styling, and functionality.
+## Tools
+Figma, VS Code, Git & GitHub, Photoshop, Illustrator, Notion, AI assistance
 
-### **JavaScript Form Validation** — *HTML5 | CSS3 | JavaScript*
-- Created a form validation practice project using JavaScript event listeners and DOM manipulation.
-- Implemented required-field checks and basic email validation.
-- Displayed inline validation messages based on user input.
-
-### **Interactive Bulb Toggle** — *HTML5 | CSS3 | JavaScript*
-- Created a beginner JavaScript interaction project to toggle a bulb ON and OFF.
-- Practised DOM element selection, event listeners, and interface state changes.
-
----
-
-## PROFESSIONAL EXPERIENCE
-
-### **VAYU STUDIO** — Game Project Manager
-*June 2023 – September 2026*
-- Coordinated project activities and development workflows for indie game projects, including *Future Fury* and *BGOC*.
-- Collaborated with development and design teams on project requirements, interface reviews, and production activities.
-- Supported quality assurance by identifying and communicating gameplay and interface issues.
-- Managed task tracking, project documentation, and team communication using Notion and Discord.
-
-### **Independent** — Freelance Visual Designer
-*3+ years of creative design experience*
-- Created branding, digital graphics, and promotional designs for Indian and international clients.
-- Applied typography, colour theory, and visual hierarchy to create user-focused digital designs.
-- Managed client requirements, feedback, revisions, and final design delivery.
-
----
-
-## EDUCATION
-
-**Bachelor of Computer Applications (BCA)**  
-S.P. Jain College (Affiliated with Veer Kunwar Singh University) — 2021
+## Education
+S.P. Jain College, Sasaram - BCA (2018 - 2021)
